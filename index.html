@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Season's greetings from GirlCon</title>
+<meta name="description" content="Season's greetings from GirlCon: a holiday postcard with photos from GirlCon 2026.">
+<link rel="icon" type="image/svg+xml" href="https://girlcon.org/GC.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section id="intro" aria-live="polite">
+  <div class="in">
+    <div class="tag">International tech conference for womxn</div>
+    <h1><span>Season's Greetings &amp; Happy Holidays</span><span>from GirlCon!</span></h1>
+    <p class="thanks">Thank you for being a member of our Professional Advisory Council!</p>
+    <div class="rule"></div>
+    <button id="open" type="button">Open your postcard</button>
+  </div>
+</section>
+
+<main id="card" aria-hidden="true">
+  <h2 class="title">A peek into GirlCon 2026</h2>
+  <div class="wrap">
+    <div class="card"><div class="float">
+    <img class="stamp" src="images/stamp.png" alt="Hand-drawn Chicago stamp" draggable="false">
+    <div class="inner">
+    <div class="face">
+      <div class="track" id="track" tabindex="0" aria-label="GirlCon 2026 photos" role="region"></div>
+      <button class="nav" id="prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="nav" id="next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="foot">
+      <div class="from">With <span class="heart" aria-label="love">♡</span>, the GirlCon Team</div>
+      <div class="dots" id="dots" role="tablist" aria-label="Choose a photo"></div>
+      <div class="count" id="count">1 / 7</div>
+    </div>
+    </div></div></div>
+  </div>
+  <p class="hint">Swipe, use the arrows, or tap a dot</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
